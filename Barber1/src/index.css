@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f7f8f7;
+    color: #1c2323;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Outfit', system-ui, sans-serif;
+  }
+}
+
+/* Signature architectural fluted wall texture inspired by the salon's sage-slate paneling */
+.bg-fluted-sage {
+  background-color: #3a4949;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px,
+    transparent 14px,
+    rgba(16, 24, 24, 0.16) 14px,
+    rgba(16, 24, 24, 0.16) 15px,
+    transparent 15px,
+    transparent 24px
+  );
+}
+
+.bg-fluted-light {
+  background-color: #eef2f1;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(109, 130, 130, 0.06) 0px,
+    rgba(109, 130, 130, 0.06) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+}
